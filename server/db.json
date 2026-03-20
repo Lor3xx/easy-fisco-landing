@@ -1,0 +1,81 @@
+{
+    "features": [
+        {
+            "id": "feature-1",
+            "name": "Consulente fiscale",
+            "icon": "fas fa-headphones-alt",
+            "iconColor": "#f25c05",
+            "description": "Il nostro consulente fiscale è sempre a tua disposizione per rispondere a tutte le tue domande e fornirti assistenza personalizzata. Che tu abbia bisogno di chiarimenti su normative fiscali, consigli su come ottimizzare la tua situazione fiscale o semplicemente desideri una guida esperta, il nostro team di consulenti è pronto ad aiutarti. Non esitare a contattarci per qualsiasi dubbio o richiesta di supporto!"
+        },
+        {
+            "id": "feature-2",
+            "name": "Applicazione Web",
+            "icon": "fas fa-desktop",
+            "iconColor": "green",
+            "description": "La nostra applicazione web ti permette di gestire facilmente la tua situazione fiscale da qualsiasi dispositivo. Con un'interfaccia intuitiva e funzionalità avanzate, potrai accedere ai tuoi dati fiscali, monitorare le tue obbligazioni e ottenere informazioni dettagliate in tempo reale."
+        },
+        {
+            "id": "feature-3",
+            "name": "Previsioni",
+            "icon": "fas fa-chart-line",
+            "iconColor": "blue",
+            "description": "Le nostre previsioni fiscali ti aiutano a pianificare il futuro con sicurezza. Utilizzando algoritmi avanzati e dati aggiornati, possiamo fornirti proiezioni accurate sulle tue future obbligazioni fiscali, consentendoti di prendere decisioni informate e ottimizzare la tua situazione finanziaria."
+        }
+    ],
+    "pricing": [
+        {
+            "id": "price-1",
+            "name": "Piano Base",
+            "features": [
+                "Accesso alla nostra applicazione web",
+                "Supporto via email",
+                "Previsioni fiscali di base",
+                "Consulente fiscale disponibile 5 giorni su 7",
+                "Report mensili",
+                "Notifiche personalizzate"
+            ],
+            "value": "250€"
+        },
+        {
+            "id": "price-2",
+            "name": "Piano Premium",
+            "features": [
+                "Tutte le funzionalità del Piano Base",
+                "Consulente fiscale disponibile 7 giorni su 7",
+                "Previsioni fiscali avanzate",
+                "Report settimanali",
+                "Accesso prioritario al supporto"
+            ],
+            "value": "500€"
+        },
+        {
+            "id": "price-3",
+            "name": "Piano Pro",
+            "features": [
+                "Tutte le funzionalità del Piano Premium",
+                "Consulente fiscale dedicato",
+                "Previsioni fiscali personalizzate",
+                "Report giornalieri",
+                "Accesso esclusivo a webinar e risorse"
+            ],
+            "value": "1000€"
+        }
+    ],
+    "faqs": [
+        {
+            "id": "faq-1",
+            "title": "Come posso contattare il consulente fiscale?",
+            "answer": "Puoi contattare il nostro consulente fiscale tramite email, telefono o chat all'interno della nostra applicazione web. Siamo disponibili 7 giorni su 7 per rispondere a tutte le tue domande e fornirti assistenza personalizzata."
+        },
+        {
+            "id": "faq-2",
+            "title": "Quali sono i metodi di pagamento accettati?",
+            "answer": "Accettiamo pagamenti tramite carta di credito, PayPal e bonifico bancario. Puoi scegliere il metodo di pagamento che preferisci durante il processo di acquisto."
+        },
+        {
+            "id": "faq-3",
+            "title": "Posso cambiare piano in qualsiasi momento?",
+            "answer": "Sì, puoi cambiare piano in qualsiasi momento. Se desideri passare a un piano superiore o inferiore, contatta il nostro supporto clienti e ti assisteremo nella procedura di cambio piano."
+        }
+    ]
+}

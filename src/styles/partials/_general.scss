@@ -1,0 +1,105 @@
+@use "./variables" as *;
+
+body {
+    font: "Open Sans", sans-serif;
+}
+
+.p-large {
+    font-size: 1.125rem;
+    line-height: 1.75rem;
+}
+
+.p-small {
+    font-size: 0.875rem;
+    line-height: 1.5rem;
+}
+
+a {
+    color: $linkColor;
+    text-decoration: underline;
+}
+
+a:hover {
+    color: darken($linkColor, 10%);
+    text-decoration: underline;
+}
+
+.btn-solid-lg {
+    display: inline-block;
+    padding: 1.625rem 2.625rem 1.625rem 2.625rem;
+    border: 1px solid $primaryColor;
+    border-radius: 30px;
+    background-color: $primaryColor;
+    color:#ffffff;
+    font-weight: 600;
+    font-size: 0.875rem;
+    line-height: 0;
+    text-decoration: none;
+    transition: all 0.2s;
+
+    &:hover {
+        background-color: transparent;
+        color: $primaryColor;
+        text-decoration: none;
+    }
+}
+
+
+.btn-solid-reg {
+    display: inline-block;
+    padding: 1.375rem 2.25rem 1.375rem 2.25rem;
+    border: 1px solid $primaryColor;
+    border-radius: 30px;
+    background-color: $primaryColor;
+    color: #ffffff;
+    font-weight: 600;
+    font-size: 0.875rem;
+    line-height: 0;
+    text-decoration: none;
+    transition: all 0.2s;
+
+    &:hover {
+        background-color: transparent;
+        color: $primaryColor;
+        text-decoration: none;
+    }
+}
+
+.btn-outline-lg {
+    display: inline-block;
+    padding: 1.625rem 2.625rem 1.625rem 2.625rem;
+    border: 1px solid $secondaryColor;
+    border-radius: 30px;
+    background-color: transparent;
+    color: $secondaryColor;
+    font-weight: 600;
+    font-size: 0.875rem;
+    line-height: 0;
+    text-decoration: none;
+    transition: all 0.2s;
+
+    &:hover {
+    background-color: $linkColor;
+    color: #ffffff;
+    text-decoration: none;
+}
+}
+
+.btn-outline-sm {
+    display: inline-block;
+    padding: 1rem 1.5rem 1rem 1.5rem;
+    border: 1px solid $secondaryColor;
+    border-radius: 30px;
+    color: $secondaryColor;
+    font-weight: 600;
+    font-size: 0.875rem;
+    line-height: 0;
+    text-decoration: none;
+    transition: all 0.2s;
+
+    &:hover {
+        background-color: $secondaryColor;
+        color: #fff;
+        text-decoration: none;
+    }
+}

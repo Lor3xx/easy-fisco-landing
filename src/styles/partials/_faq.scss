@@ -1,0 +1,67 @@
+@use "./variables" as *;
+$accordionBorderColor: #cdcedd;
+$accordionButtonOpen: #212529;
+
+.question {
+    padding-top: 9rem;
+    padding-bottom: 9rem;
+
+    .heading {
+        margin-bottom: 1.5rem;
+        text-align: center;
+    }
+
+    .accordion-item {
+        padding-bottom: 1rem;
+        border: none;
+        border-bottom: 1px solid $accordionBorderColor;
+
+        .accordion-header {
+            width: 100%;
+
+            .accordion-button {
+                width: auto;
+                padding-top: 2rem;
+                padding-left: 0;
+                background: none;
+                box-shadow: none;
+                font-weight: 600;
+                font-size: 1.15rem;
+                line-height: 1.625rem;
+
+                &::before {
+                    align-self: flex-start;
+                    flex-shrink: 0;
+                    width: 1.125rem;
+                    height: 0.75rem;
+                    margin-top: 0.5rem;
+                    margin-right: 0.75rem;
+                    margin-left: auto;
+                    content: "";
+                    background-repeat: no-repeat;
+                    background-size: 1.125rem;
+                    transition: transform 0.2s ease-in-out;
+                }
+
+                &:not(.collapsed)::before {
+                    transform: rotate(-180deg);
+                }
+
+                &:not(.collapsed) {
+                    color: $accordionButtonOpen;
+                }
+
+                &::after, &:not(.collapsed)::after {
+                    display: none;
+                }
+                    
+            }
+
+            .accordion-body {
+                padding-top: 0;
+                padding-left: 1.875rem;
+                padding-bottom: 1.125rem;
+            }
+        }
+    }
+}
